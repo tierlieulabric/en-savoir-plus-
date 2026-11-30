@@ -388,7 +388,7 @@ abbr {
 .backgroundcolor4 {
     background-color: gold;
     border-radius: 20px;
-    padding: 5px;
+    padding: 20px;
     margin: 50px;
 }
 
@@ -415,8 +415,8 @@ label {
     padding-right: 10px;
 }
 
-select {
-    padding: 2px 5px;
+.select {
+    padding: 2px 2px 2px 2px;
 }
 
 label {
